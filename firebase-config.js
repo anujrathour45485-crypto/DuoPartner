@@ -1,10 +1,9 @@
-// Paste the Web app config from Firebase Console > Project settings > Your apps.
-// Firebase client config is not a password. Keep database access protected by firestore.rules.
+// DuoPartner Firebase Configuration
 export const firebaseConfig = {
-  apiKey: "PASTE_API_KEY_HERE",
-  authDomain: "PASTE_PROJECT_ID.firebaseapp.com",
-  projectId: "PASTE_PROJECT_ID",
-  storageBucket: "PASTE_PROJECT_ID.firebasestorage.app",
-  messagingSenderId: "PASTE_MESSAGING_SENDER_ID",
-  appId: "PASTE_APP_ID"
+  apiKey: "AIzaSyBpMRi8jpiEY90MronXIpZCJqYkRNgNmkQ",
+  authDomain: "duopartner-bff91.firebaseapp.com",
+  projectId: "duopartner-bff91",
+  storageBucket: "duopartner-bff91.firebasestorage.app",
+  messagingSenderId: "535649004824",
+  appId: "1:535649004824:web:adf661ba208d6d803bc26d"
 };
