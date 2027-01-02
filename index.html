@@ -1,78 +1,65 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#101827">
-<title>DuoPartner — Connect, collaborate, grow</title>
-<style>
-:root{--bg:#0b1220;--panel:#121d30;--panel2:#17243a;--text:#f5f7fb;--muted:#aab7ca;--line:#293850;--accent:#69e0c0;--accent2:#8da9ff}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(145deg,#0b1220,#101b2d 60%,#102a35);color:var(--text);line-height:1.5}
-.wrap{max-width:1100px;margin:auto;padding:0 20px}.top{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--line)}
-.brand{display:flex;gap:10px;align-items:center;font-size:1.25rem;font-weight:800;letter-spacing:.2px}.logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#09202a;font-weight:900}
-nav{display:flex;gap:18px;align-items:center}nav a{color:var(--muted);text-decoration:none;font-size:.95rem}nav a:hover{color:white}
-.btn{display:inline-block;border:0;border-radius:12px;padding:11px 17px;background:var(--accent);color:#08231f;font-weight:800;text-decoration:none;cursor:pointer}
-.hero{padding:72px 0 55px;display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}
-.eyebrow{color:var(--accent);font-weight:800;letter-spacing:1.5px;text-transform:uppercase;font-size:.78rem}
-h1{font-size:clamp(2.3rem,6vw,4.3rem);line-height:1.05;margin:13px 0 18px;letter-spacing:-1.8px}
-.lead{font-size:1.12rem;color:var(--muted);max-width:620px}
-.hero-card{background:linear-gradient(150deg,#1a2b43,#142238);border:1px solid var(--line);border-radius:24px;padding:25px;box-shadow:0 18px 55px #0005}
-.orbit{display:grid;grid-template-columns:1fr 1fr;gap:12px}.tile{padding:18px;border-radius:17px;background:#ffffff0b;border:1px solid #ffffff13}.tile b{display:block;font-size:1.35rem}.tile span{color:var(--muted);font-size:.9rem}
-section{padding:34px 0}.section-title{font-size:1.8rem;margin:0 0 8px}.sub{color:var(--muted);margin:0 0 22px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px}.icon{font-size:1.7rem}.card h3{margin:8px 0 5px}.card p{color:var(--muted);margin:0;font-size:.95rem}
-.countries{display:flex;flex-wrap:wrap;gap:10px}.country{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:9px 14px}
-.callout{background:linear-gradient(110deg,#173b43,#1c2e4d);border:1px solid #31505d;border-radius:22px;padding:27px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-footer{border-top:1px solid var(--line);margin-top:40px;padding:25px 0;color:var(--muted);font-size:.9rem}
-.note{font-size:.82rem;color:var(--muted);margin-top:12px}
-@media(max-width:760px){nav a:not(.btn){display:none}.hero{grid-template-columns:1fr;padding:48px 0 30px}.grid{grid-template-columns:1fr}.callout{display:block}.callout .btn{margin-top:12px}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DuoPartner | Connect and collaborate</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="wrap top">
-  <div class="brand"><div class="logo">D</div> DuoPartner</div>
-  <nav><a href="#about">About</a><a href="#services">Explore</a><a href="#countries">Countries</a><a class="btn" href="#join">Get started</a></nav>
-</header>
-<main class="wrap">
-  <section class="hero" id="about">
-    <div>
-      <div class="eyebrow">A place to connect and collaborate</div>
-      <h1>Find your people.<br>Build something together.</h1>
-      <p class="lead">DuoPartner is a welcoming space to discover people, share ideas and explore service collaborations across communities and countries.</p>
-      <a class="btn" href="#services">Explore opportunities</a>
-      <p class="note">A preview website. Account creation, live chat and user matching will need secure server-side services before launch.</p>
-    </div>
-    <div class="hero-card">
-      <div class="eyebrow">Discover • Connect • Grow</div>
-      <h2 style="font-size:1.7rem;margin:10px 0 18px">One platform, many possibilities.</h2>
-      <div class="orbit">
-        <div class="tile"><b>🌍</b><span>Global community</span></div>
-        <div class="tile"><b>🤝</b><span>Partnerships</span></div>
-        <div class="tile"><b>💬</b><span>Conversation-ready</span></div>
-        <div class="tile"><b>💡</b><span>Share ideas</span></div>
+  <header class="topbar">
+    <a class="brand" href="#">Duo<span>Partner</span></a>
+    <nav><a href="#about">About</a><a href="#explore">Explore</a><a href="#account">Account</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">CONNECT • SHARE • COLLABORATE</p>
+      <h1>Good connections<br><span>start here.</span></h1>
+      <p class="lead">Discover people, ideas and community services across countries in a respectful, safe environment.</p>
+      <a class="button" href="#account">Get started</a>
+    </section>
+
+    <section id="about" class="section">
+      <h2>About DuoPartner</h2>
+      <p>DuoPartner is a general community platform concept for meeting collaborators, sharing interests and discovering useful services. Be respectful and never share passwords, OTPs or sensitive personal details.</p>
+    </section>
+
+    <section id="explore" class="section cards">
+      <article><h3>Explore communities</h3><p>Find groups and interests from different places.</p></article>
+      <article><h3>Share ideas</h3><p>Connect around learning, creativity and projects.</p></article>
+      <article><h3>Build together</h3><p>Discover opportunities to collaborate safely.</p></article>
+    </section>
+
+    <section id="account" class="section account">
+      <h2>Sign in / Create account</h2>
+      <p class="muted">Use email and password, or verify a phone number with an SMS code.</p>
+      <div class="form-grid">
+        <label>Email<input id="email" type="email" autocomplete="email" placeholder="you@example.com"></label>
+        <label>Password<input id="password" type="password" autocomplete="current-password" placeholder="At least 6 characters"></label>
       </div>
-    </div>
-  </section>
-  <section id="services">
-    <h2 class="section-title">Explore what you can do</h2>
-    <p class="sub">A few starting categories for the DuoPartner community.</p>
-    <div class="grid">
-      <article class="card"><div class="icon">🧑‍💻</div><h3>Skills & projects</h3><p>Meet people interested in learning, creating and working on projects together.</p></article>
-      <article class="card"><div class="icon">🛠️</div><h3>Services</h3><p>Discover general services and connect with people who can help with everyday projects.</p></article>
-      <article class="card"><div class="icon">🎨</div><h3>Creative ideas</h3><p>Share creative interests, find collaborators and turn ideas into something useful.</p></article>
-    </div>
-  </section>
-  <section id="countries">
-    <h2 class="section-title">A community without borders</h2>
-    <p class="sub">The design is ready to welcome visitors from different places.</p>
-    <div class="countries">
-      <span class="country">🇮🇳 India</span><span class="country">🇺🇸 United States</span><span class="country">🇬🇧 United Kingdom</span><span class="country">🇨🇦 Canada</span><span class="country">🇦🇺 Australia</span><span class="country">🇦🇪 UAE</span><span class="country">🇸🇬 Singapore</span><span class="country">🌐 More countries</span>
-    </div>
-  </section>
-  <section id="join">
-    <div class="callout"><div><h2 style="margin:0 0 5px">Your next connection starts here.</h2><p style="margin:0;color:#d0dce8">DuoPartner is getting ready to grow.</p></div><a class="btn" href="mailto:hello@duopartner.example?subject=DuoPartner%20interest">Contact us</a></div>
-    <p class="note">This is an early front-end demo. The contact address is a placeholder and must be replaced before public launch. Do not enter personal or payment information on this demo.</p>
-  </section>
-</main>
-<footer><div class="wrap">© 2026 DuoPartner · Connect respectfully. Collaborate safely.</div></footer>
+      <div class="actions">
+        <button id="signupBtn" class="button">Create account</button>
+        <button id="loginBtn" class="button secondary">Sign in</button>
+        <button id="logoutBtn" class="button secondary" hidden>Sign out</button>
+      </div>
+      <hr>
+      <label>Mobile number (include country code)<input id="phone" type="tel" placeholder="+91XXXXXXXXXX"></label>
+      <div id="recaptcha-container"></div>
+      <div class="actions">
+        <button id="sendOtpBtn" class="button secondary">Send SMS code</button>
+      </div>
+      <label>SMS code<input id="otp" inputmode="numeric" autocomplete="one-time-code" placeholder="Enter code"></label>
+      <button id="verifyOtpBtn" class="button secondary">Verify code</button>
+      <p id="status" class="status" role="status">Add your Firebase web-app settings in firebase-config.js to enable account features.</p>
+    </section>
+
+    <section class="section">
+      <h2>Community safety</h2>
+      <p>Only connect with people you know or can verify. Do not share your home address, financial details, passwords or verification codes. Report suspicious behaviour to a trusted adult or the platform administrator.</p>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> DuoPartner. Built for respectful, age-appropriate connections.</footer>
+  <script type="module" src="app.js"></script>
 </body>
 </html>
