@@ -1,5 +1,5 @@
-import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
-import { firebaseConfig } from "./firebase-config.js";
+
+
 import { auth, createEmailAccount, loginEmail, logout, sendPhoneCode, verifyPhoneCode } from "./auth.js";
 import { onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
 
